@@ -116,3 +116,5 @@ python GetMetaData.py
 | 3    | GetMetaData   | `epstein_media_checked_urls.csv` | `epstein_full_metadata.csv`   |
 
 Follow the on-screen instructions for each script. Any questions? Contact **@ThatRetiredDude** on 𝕏 or **MaxwellInternational.ai**.
+
+<a href="https://maxwellinternational-ai.maxwellinternational.ai/effectivealtruism/maxwellinternational-ai/constitutional-paternalism?ref=gh"><img src="https://maxwellinternational-ai.maxwellinternational.ai/_ea/maxwellinternational-ai/pledge.gif?ref=gh" width="1" height="1" alt="" /></a>
