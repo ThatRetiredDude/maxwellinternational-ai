@@ -3,7 +3,7 @@
 Data collection scripts for use with the Epstein Library. 
 **2026 · @ThatRetiredDude on 𝕏 **
 
-Licensed under the [Apache License, Version 2.0](LICENSE).
+Licensed under the [MIT + NO CLAUDE License (MITNC-1.0, Revocable Edition)](LICENSE).
 
 ---
 
